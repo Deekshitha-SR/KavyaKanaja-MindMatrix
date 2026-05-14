@@ -6,7 +6,7 @@
 ---
 
 ## About Me
-I am Darshan, a passionate Full Stack and Android developer focused on building modern, scalable, and user-centric applications. I specialize in Kotlin, Jetpack Compose, and Clean Architecture principles, with a keen interest in integrating AI solutions into mobile experiences.
+I am Deekshitha S R, a passionate Full Stack and Android developer focused on building modern, scalable, and user-centric applications. I specialize in Kotlin, Jetpack Compose, and Clean Architecture principles, with a keen interest in integrating AI solutions into mobile experiences.
 
 ---
 
